@@ -63,6 +63,7 @@ A collection of interesting networks and technology aiming at re-decentralizing 
 * [Bitsquare](https://bitsquare.io) Bitsquare is a decentralized bitcoin exchange. It supports national currencies (fiat) with a variety of payment methods as well as alternative cryptocurrencie
 * [Ethereum](https://ethereum.org/) is an enhanced cryptocurrency with support for Next-Generation Generalized Smart Contract and Smart Property.
 * [LiteCoin](https://litecoin.org/)  is a peer-to-peer Internet currency that enables instant payments to anyone in the world (was based on Bitcoin)
+* [Nano](https://nano.org/) (XNO) is a feeless peer-to-peer digital currency. Every account has its own chain of blocks (a block lattice) and transfers are confirmed in about a second by Open Representative Voting, with no mining.
 * [PeerCoin/PPCoin](http://ppcoin.org/) is the first known cryptocurrency based on an implementation of a combined proof-of-stake/proof-of-work system
 
 ## Developer tools and frameworks
